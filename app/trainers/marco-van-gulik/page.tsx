@@ -11,30 +11,26 @@ import { site, trainers } from "@/lib/site";
 const trainer = trainers.find((t) => t.slug === "marco-van-gulik")!;
 
 export const metadata: Metadata = {
-  title: "Marco van Gulik Senior Instructor Hapkido Waalwijk",
+  title: "Marco van Gulik Senior Instructor Hapkido Yong",
   description:
-    "KSN Marco van Gulik (2e Dan Hapkido Combinatie) is Senior Instructor bij Hapkido Yong Waalwijk. Specialist Pencak Silat en weerbaarheidstraining.",
+    "KSN Marco van Gulik (2e Dan Hapkido Combinatie) is Senior Instructor bij Hapkido Yong. Ervaren in Hapkido Combinatie en weerbaarheidstraining.",
   keywords: [
     "marco van gulik hapkido",
-    "hapkido waalwijk",
-    "hapkido combinatie waalwijk",
-    "pencak silat waalwijk",
-    "zelfverdediging waalwijk",
     "hapkido instructor noord-brabant",
   ],
   alternates: { canonical: `${site.url}/trainers/marco-van-gulik` },
   openGraph: {
-    title: "Marco van Gulik Senior Instructor Hapkido Yong Waalwijk",
+    title: "Marco van Gulik Senior Instructor Hapkido Yong",
     description:
-      "KSN Marco van Gulik (2e Dan) geeft les bij Hapkido Yong Waalwijk. Specialist Pencak Silat en Hapkido Combinatie. Maandag en zaterdag.",
+      "KSN Marco van Gulik (2e Dan) is Senior Instructor bij Hapkido Yong. Ervaren in Hapkido Combinatie en weerbaarheidstraining.",
     locale: "nl_NL",
     type: "profile",
-    images: [{ url: "/images/trainers/marco-van-gulik.jpg", width: 800, height: 1067, alt: "KSN Marco van Gulik Senior Instructor Hapkido Yong Waalwijk" }],
+    images: [{ url: "/images/trainers/marco-van-gulik.jpg", width: 800, height: 1067, alt: "KSN Marco van Gulik Senior Instructor Hapkido Yong" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Marco van Gulik Hapkido Waalwijk",
-    description: "Senior Instructor Hapkido Yong Waalwijk. Pencak Silat & Hapkido Combinatie. Gratis proefles.",
+    title: "Marco van Gulik Hapkido Yong",
+    description: "Senior Instructor bij Hapkido Yong. Hapkido Combinatie en weerbaarheidstraining.",
     images: ["/images/trainers/marco-van-gulik.jpg"],
   },
 };
@@ -53,7 +49,7 @@ export default function Page() {
         ]}
       />
       <PageHero
-        eyebrow="Senior Instructor Waalwijk"
+        eyebrow="Senior Instructor"
         title={trainer.name}
         subtitle={trainer.rank}
         breadcrumb={[
@@ -70,7 +66,7 @@ export default function Page() {
               {trainer.photo ? (
                 <Image
                   src={trainer.photo}
-                  alt="KSN Marco van Gulik 2e Dan Hapkido Combinatie, Senior Instructor en hoofdtrainer van Hapkido Yong Waalwijk"
+                  alt="KSN Marco van Gulik 2e Dan Hapkido Combinatie, Senior Instructor van Hapkido Yong"
                   fill
                   sizes="(max-width: 1024px) 50vw, 17vw"
                   className="object-cover object-top"
@@ -86,7 +82,7 @@ export default function Page() {
           <Reveal delay={150} className="lg:col-span-10">
             <div className="badge-gold mb-4">{trainer.shortRank}</div>
             <h2 className="font-[family-name:var(--font-display)] text-3xl md:text-5xl tracking-tight mb-6">
-              Senior Instructor met Pencak Silat-achtergrond
+              Senior Instructor en weerbaarheidstrainer
             </h2>
             <div className="space-y-5 text-[color:var(--color-text)] leading-relaxed">
               <p>{trainer.bio}</p>
@@ -99,15 +95,15 @@ export default function Page() {
         <div className="container-x max-w-3xl">
           <Reveal>
             <h2 className="font-[family-name:var(--font-display)] text-3xl md:text-4xl tracking-tight mb-4">
-              Train Hapkido Combinatie in Waalwijk
+              Train mee bij Hapkido Yong
             </h2>
             <p className="text-[color:var(--color-muted)] leading-relaxed">
-              Marco geeft les op <Link href="/lessen/waalwijk" className="text-[color:var(--color-accent-300)] hover:underline">Dominee Louwe Kooymanslaan 9 in Waalwijk</Link>. Lees alles over <Link href="/hapkido-combinatie" className="text-[color:var(--color-accent-300)] hover:underline">Hapkido Combinatie</Link> of bekijk alle <Link href="/trainers" className="text-[color:var(--color-accent-300)] hover:underline">trainers van Hapkido Yong</Link>.
+              Plan een gratis proefles in <Link href="/lessen/berkel-enschot" className="text-[color:var(--color-accent-300)] hover:underline">Berkel-Enschot</Link>. Lees alles over <Link href="/hapkido-combinatie" className="text-[color:var(--color-accent-300)] hover:underline">Hapkido Combinatie</Link> of bekijk alle <Link href="/trainers" className="text-[color:var(--color-accent-300)] hover:underline">trainers van Hapkido Yong</Link>.
             </p>
           </Reveal>
         </div>
       </section>
-      <CTABanner title="Train onder Marco" subtitle="Maandag en zaterdag in Waalwijk." />
+      <CTABanner title="Train mee bij Hapkido Yong" subtitle="Gratis proefles in Berkel-Enschot." />
     </>
   );
 }

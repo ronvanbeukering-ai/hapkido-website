@@ -9,7 +9,7 @@ import { site, faq } from "@/lib/site";
 export const metadata: Metadata = {
   title: "FAQ Veelgestelde vragen over Hapkido Combinatie",
   description:
-    "Antwoorden op al je vragen over hapkido: leeftijd, kosten, proefles, banden en examens. Hapkido Yong, Berkel-Enschot en Waalwijk, Noord-Brabant.",
+    "Antwoorden op al je vragen over hapkido: leeftijd, kosten, proefles, banden en examens. Hapkido Yong, Berkel-Enschot, Noord-Brabant.",
   keywords: [
     "hapkido vragen",
     "hapkido beginnen",
@@ -24,7 +24,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "FAQ Veelgestelde vragen over Hapkido Combinatie",
     description:
-      "Alles over hapkido: leeftijd, contributie, proefles, banden en examens. Hapkido Yong in Berkel-Enschot en Waalwijk.",
+      "Alles over hapkido: leeftijd, contributie, proefles, banden en examens. Hapkido Yong in Berkel-Enschot.",
     locale: "nl_NL",
     type: "website",
     images: [{ url: "/images/training/training-1.jpg", width: 1200, height: 630, alt: "Hapkido Yong veelgestelde vragen" }],

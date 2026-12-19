@@ -11,7 +11,7 @@ import { site } from "@/lib/site";
 export const metadata: Metadata = {
   title: "Hapkido voor Kinderen, vanaf 7 jaar | Hapkido Yong",
   description:
-    "Hapkido voor kinderen: vanaf 7 jaar in Berkel-Enschot, vanaf 11 jaar in Waalwijk. Zelfvertrouwen, discipline en plezier. Plan een gratis proefles.",
+    "Hapkido voor kinderen: vanaf 7 jaar in Berkel-Enschot. Zelfvertrouwen, discipline en plezier. Plan een gratis proefles.",
   keywords: [
     "hapkido kinderen",
     "hapkido voor kinderen",
@@ -19,14 +19,13 @@ export const metadata: Metadata = {
     "jeugdlessen hapkido",
     "zelfverdediging kinderen",
     "hapkido kinderen Berkel-Enschot",
-    "hapkido kinderen Waalwijk",
     "vechtsport kinderen Tilburg",
   ],
   alternates: { canonical: `${site.url}/hapkido-kinderen` },
   openGraph: {
     title: "Hapkido voor Kinderen, vanaf 7 jaar | Hapkido Yong",
     description:
-      "Hapkido voor kinderen: vanaf 7 jaar in Berkel-Enschot, vanaf 11 jaar in Waalwijk — zelfvertrouwen, discipline en plezier.",
+      "Hapkido voor kinderen: vanaf 7 jaar in Berkel-Enschot — zelfvertrouwen, discipline en plezier.",
     locale: "nl_NL",
     type: "website",
     images: [{ url: "/images/training/training-4.jpg", width: 1200, height: 630, alt: "Hapkido voor kinderen bij Hapkido Yong" }],
@@ -34,7 +33,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Hapkido voor Kinderen, vanaf 7 jaar | Hapkido Yong",
-    description: "Vanaf 7 jaar in Berkel-Enschot, vanaf 11 jaar in Waalwijk.",
+    description: "Vanaf 7 jaar in Berkel-Enschot.",
     images: ["/images/training/training-4.jpg"],
   },
 };
@@ -84,7 +83,7 @@ export default function HapkidoKinderenPage() {
       <PageHero
         eyebrow="Hapkido voor kinderen"
         title="Sterker in hun schoenen, vanaf 7 jaar"
-        subtitle="Aparte jeugdlessen in Berkel-Enschot vanaf 7 jaar, en samen trainen met de volwassenen in de gemixte groep in Waalwijk vanaf 11 jaar."
+        subtitle="Aparte jeugdlessen in Berkel-Enschot vanaf 7 jaar."
         breadcrumb={[
           { name: "Home", href: "/" },
           { name: "Hapkido voor kinderen", href: "/hapkido-kinderen" },
@@ -96,8 +95,7 @@ export default function HapkidoKinderenPage() {
         <div className="container-x py-5 flex flex-wrap items-center gap-3 text-sm">
           <Calendar size={16} className="text-[color:var(--color-accent-500)] shrink-0" />
           <span className="text-[color:var(--color-text)]">
-            <strong>Berkel-Enschot:</strong> ma 18:30–19:15 (t/m 12 jaar), wo 18:30–19:15 (t/m 13 jaar), za 11:30–12:15 (t/m 13 jaar).{" "}
-            <strong>Waalwijk:</strong> ma en za, gemixte groep samen met de volwassenen, vanaf 11 jaar.
+            <strong>Berkel-Enschot:</strong> ma 18:30–19:15 (t/m 12 jaar), wo 18:30–19:15 (t/m 13 jaar), za 11:30–12:15 (t/m 13 jaar).
           </span>
           <Link href="/lessen/berkel-enschot" className="ml-auto font-semibold text-[color:var(--color-accent-600)] hover:underline shrink-0">
             Bekijk lesrooster
@@ -190,8 +188,7 @@ export default function HapkidoKinderenPage() {
           <p className="mt-4 text-[color:var(--color-text)] max-w-2xl leading-relaxed">
             De jeugdlessen in Berkel-Enschot staan onder leiding van Master Ron van Beukering (6e Dan), met Jesse van
             Mierlo (2e Dan) — gericht op techniek en jeugdtraining — en CGN Leonie Klerkx (1e Dan), met affiniteit
-            voor jeugd- en vrouwenlessen. In Waalwijk traint de jeugd vanaf 11 jaar mee in de gemixte groep van KSN
-            Marco van Gulik (2e Dan).
+            voor jeugd- en vrouwenlessen.
           </p>
           <Link href="/trainers" className="mt-6 inline-block font-semibold text-[color:var(--color-accent-600)] hover:underline">
             Bekijk alle trainers →

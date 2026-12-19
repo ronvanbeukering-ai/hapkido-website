@@ -10,7 +10,7 @@ import { site } from "@/lib/site";
 export const metadata: Metadata = {
   title: "Hapkido Contributie & Tarieven Noord-Brabant",
   description:
-    "Hapkido Yong contributie: jeugd €75/kwartaal, volwassenen €90/kwartaal, strippenkaart €75 per 10 lessen. Eerlijke tarieven in Berkel-Enschot en Waalwijk.",
+    "Hapkido Yong contributie: jeugd €75/kwartaal, volwassenen €90/kwartaal, strippenkaart €75 per 10 lessen. Eerlijke tarieven in Berkel-Enschot.",
   keywords: [
     "hapkido contributie",
     "hapkido kosten",
@@ -24,7 +24,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Hapkido Contributie & Tarieven Hapkido Yong",
     description:
-      "Hapkido lessen vanaf €75 per kwartaal. Jeugd, volwassenen en strippenkaart. Berkel-Enschot en Waalwijk.",
+      "Hapkido lessen vanaf €75 per kwartaal. Jeugd, volwassenen en strippenkaart. Berkel-Enschot.",
     locale: "nl_NL",
     type: "website",
     images: [{ url: "/images/training/training-1.jpg", width: 1200, height: 630, alt: "Hapkido Yong tarieven en contributie" }],

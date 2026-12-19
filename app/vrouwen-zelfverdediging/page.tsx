@@ -12,7 +12,7 @@ import { site } from "@/lib/site";
 export const metadata: Metadata = {
   title: "Zelfverdediging voor Vrouwen | Hapkido Yong",
   description:
-    "Zelfverdediging voor vrouwen, verweven in de reguliere hapkido-lessen in Berkel-Enschot en Waalwijk: grenzen aangeven, situaties inschatten en verdedigen.",
+    "Zelfverdediging voor vrouwen, verweven in de reguliere hapkido-lessen in Berkel-Enschot: grenzen aangeven, situaties inschatten en verdedigen.",
   keywords: [
     "zelfverdediging voor vrouwen",
     "vrouwen zelfverdediging",
@@ -20,7 +20,6 @@ export const metadata: Metadata = {
     "weerbaarheidstraining vrouwen",
     "hapkido voor vrouwen",
     "zelfverdediging berkel-enschot",
-    "zelfverdediging waalwijk",
   ],
   alternates: { canonical: `${site.url}/vrouwen-zelfverdediging` },
   openGraph: {
@@ -84,7 +83,7 @@ export default function VrouwenZelfverdedigingPage() {
       <PageHero
         eyebrow="Zelfverdediging voor vrouwen"
         title="Vertrouwen op jezelf en je grenzen aangeven"
-        subtitle="Verweven in onze reguliere lessen in Berkel-Enschot en Waalwijk — geen aparte cursus nodig."
+        subtitle="Verweven in onze reguliere lessen in Berkel-Enschot — geen aparte cursus nodig."
         breadcrumb={[
           { name: "Home", href: "/" },
           { name: "Zelfverdediging voor vrouwen", href: "/vrouwen-zelfverdediging" },

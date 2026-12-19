@@ -1,4 +1,4 @@
-import { site, locations, trainers, faq } from "./site";
+import { site, allLocations, trainers, faq } from "./site";
 
 export const organizationSchema = {
   "@context": "https://schema.org",
@@ -7,7 +7,7 @@ export const organizationSchema = {
   name: site.name,
   alternateName: [site.altName, "Hapkido Combinatie", "Kwan Nyom Hapkido Nederland"],
   description:
-    "Hapkido Yong biedt Hapkido Combinatie (Koreaans MMA) op twee locaties in Noord-Brabant: Berkel-Enschot en Waalwijk. Opgericht door Master Ron van Beukering in 2006.",
+    "Hapkido Yong biedt Hapkido Combinatie (Koreaans MMA) in Berkel-Enschot, Noord-Brabant. Opgericht door Master Ron van Beukering in 2006.",
   foundingDate: "2006",
   url: site.url,
   logo: {
@@ -83,7 +83,7 @@ const dayMap: Record<string, string> = {
 };
 
 export function locationSchema(slug: string) {
-  const loc = locations.find((l) => l.slug === slug);
+  const loc = allLocations.find((l) => l.slug === slug);
   if (!loc) return null;
   const trainer = trainers.find((t) => t.slug === loc.trainerSlug);
   return {
@@ -184,7 +184,7 @@ export const videoSchema = {
   "@type": "VideoObject",
   name: "Hapkido Yong, Training en zelfverdediging",
   description:
-    "Impressie van Hapkido Combinatie training bij Hapkido Yong in Berkel-Enschot en Waalwijk. Koreaans MMA voor alle leeftijden.",
+    "Impressie van Hapkido Combinatie training bij Hapkido Yong in Berkel-Enschot. Koreaans MMA voor alle leeftijden.",
   thumbnailUrl: `${site.url}/images/video-thumbnail.jpg`,
   uploadDate: "2020-04-01",
   contentUrl: "https://vimeo.com/400308195",

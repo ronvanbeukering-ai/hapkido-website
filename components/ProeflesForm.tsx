@@ -8,7 +8,6 @@ type State = "idle" | "success" | "error";
 
 const dagPerLocatie: Record<string, string[]> = {
   "Berkel-Enschot": ["Maandag", "Woensdag", "Zaterdag"],
-  "Waalwijk": ["Maandag", "Zaterdag"],
 };
 
 export function ProeflesForm({ compact = false, locatie }: { compact?: boolean; locatie?: string }) {
@@ -159,7 +158,7 @@ export function ProeflesForm({ compact = false, locatie }: { compact?: boolean; 
       ) : (
         <fieldset className="mt-5">
           <legend className="label">Locatie *</legend>
-          <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
             {locations.map((l) => (
               <label key={l.slug} className="cursor-pointer border border-[color:var(--color-border)] rounded-md px-4 py-3 text-sm text-[color:var(--color-text)] has-[:checked]:border-[color:var(--color-accent-600)] has-[:checked]:bg-[color:var(--color-accent-600)]/10">
                 <input type="radio" name="locatie" value={l.city} required onChange={() => { setGekozenLocatie(l.city); setVoorkeursdagen([]); }} className="sr-only" />

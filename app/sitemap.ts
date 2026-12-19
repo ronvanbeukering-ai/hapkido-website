@@ -16,7 +16,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${base}/hapkido-combinatie`, lastModified, changeFrequency: "monthly", priority: 0.9 },
     { url: `${base}/proefles`, lastModified, changeFrequency: "monthly", priority: 0.9 },
     { url: `${base}/lessen/berkel-enschot`, lastModified, changeFrequency: "weekly", priority: 0.9 },
-    { url: `${base}/lessen/waalwijk`, lastModified, changeFrequency: "weekly", priority: 0.9 },
     // Secundaire pagina's
     { url: `${base}/trainers`, lastModified, changeFrequency: "monthly", priority: 0.8 },
     { url: `${base}/vrouwen-zelfverdediging`, lastModified, changeFrequency: "monthly", priority: 0.8 },

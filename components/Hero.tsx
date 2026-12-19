@@ -41,14 +41,14 @@ export function HomeHero() {
 
       <div className="relative z-10 container-x text-center pt-28 pb-20 md:pt-32 md:pb-24">
         <div className="badge-red inline-flex mb-6">
-          <span>Berkel-Enschot · Waalwijk · sinds 2006</span>
+          <span>Berkel-Enschot · sinds 2006</span>
         </div>
         <h1 className="font-[family-name:var(--font-display)] text-5xl sm:text-6xl md:text-8xl text-white tracking-tight leading-[0.95] max-w-5xl mx-auto">
           Hapkido<br />
           <span className="text-[color:var(--color-accent-400)]">voor alle</span> leeftijden
         </h1>
         <p className="mt-6 text-base sm:text-lg text-white/85 max-w-xl mx-auto leading-relaxed">
-          Hapkido Combinatie, het Koreaanse MMA. Zelfverdediging voor vrouwen, mannen en kinderen. Twee locaties in Noord-Brabant: Berkel-Enschot en Waalwijk.
+          Hapkido Combinatie, het Koreaanse MMA. Zelfverdediging voor vrouwen, mannen en kinderen. In Berkel-Enschot, vlak bij Tilburg.
         </p>
         <div className="mt-8 flex flex-col sm:flex-row gap-3 items-center justify-center">
           <Link href="/proefles" className="btn-primary w-full sm:w-auto group">

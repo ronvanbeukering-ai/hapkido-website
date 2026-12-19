@@ -19,7 +19,6 @@ export const siteKeywords = [
   "braziliaans jiu-jitsu",
   "jiu-jitsu",
   "krav maga",
-  "pencak silat",
   "judo",
   "boksen",
   // Doelgroep
@@ -43,11 +42,9 @@ export const siteKeywords = [
   "zelfverdediging voor vrouwen",
   // Lokaal
   "hapkido berkel-enschot",
-  "hapkido waalwijk",
   "hapkido tilburg",
   "hapkido noord-brabant",
   "zelfverdediging berkel-enschot",
-  "zelfverdediging waalwijk",
   "zelfverdediging tilburg",
   "martial arts tilburg",
   "martial arts noord-brabant",
@@ -58,7 +55,7 @@ export const site = {
   altName: "Complete Self Defence",
   tagline: "Zelfverdediging voor alle leeftijden",
   description:
-    "Hapkido Combinatie, Koreaans MMA voor alle leeftijden. Twee locaties in Noord-Brabant: Berkel-Enschot en Waalwijk. Plan een gratis proefles.",
+    "Hapkido Combinatie, Koreaans MMA voor alle leeftijden. In Berkel-Enschot bij Tilburg, Noord-Brabant. Plan een gratis proefles.",
   url: "https://hapkidonederland.nl",
   domainAlias: "completeselfdefence.nl",
   phone: "+31 6 46 55 55 55",
@@ -75,7 +72,7 @@ export const site = {
   stats: [
     { value: "18+", label: "Jaar in Nederland" },
     { value: "150+", label: "Actieve leden" },
-    { value: "2", label: "Locaties" },
+    { value: "2006", label: "Opgericht" },
     { value: "9", label: "Vechtsporten gecombineerd" },
   ],
 } as const;
@@ -94,9 +91,11 @@ export type Location = {
   mapsUrl: string;
   mapsEmbed: string;
   photo: string;
+  /** false = locatie tijdelijk gestopt: niet tonen, geen aanmeldingen */
+  active: boolean;
 };
 
-export const locations: Location[] = [
+export const allLocations: Location[] = [
   {
     slug: "berkel-enschot",
     city: "Berkel-Enschot",
@@ -119,6 +118,7 @@ export const locations: Location[] = [
     mapsUrl: "https://www.google.com/maps/search/?api=1&query=Kerkstraat+9B+Berkel-Enschot",
     mapsEmbed: "https://www.google.com/maps?q=Kerkstraat+9B+Berkel-Enschot&z=16&output=embed",
     photo: "/images/training/training-4.jpg",
+    active: true,
   },
   {
     slug: "waalwijk",
@@ -136,8 +136,14 @@ export const locations: Location[] = [
     mapsUrl: "https://www.google.com/maps/search/?api=1&query=Dominee+Louwe+Kooymanslaan+9+Waalwijk",
     mapsEmbed: "https://www.google.com/maps?q=Dominee+Louwe+Kooymanslaan+9+Waalwijk&z=16&output=embed",
     photo: "/images/training/training-2.jpg",
+    // Waalwijk is tijdelijk gestopt. Weer openen: zet op true en haal de
+    // redirect voor /lessen/waalwijk weg uit next.config.ts.
+    active: false,
   },
 ];
+
+/** Alleen de locaties waar nu les wordt gegeven. */
+export const locations = allLocations.filter((l) => l.active);
 
 export type Trainer = {
   slug: string;
@@ -171,9 +177,8 @@ export const trainers: Trainer[] = [
     rank: "2e Dan Hapkido Combinatie · Senior Instructor · 1e Dan Kwan Nyom Hapkido",
     shortRank: "2e Dan",
     role: "Senior Instructor",
-    location: "Waalwijk",
-    bio: "Senior Instructor met een sterke Pencak Silat-achtergrond. Al jaren actief als trainer Marietje Kessels-project en Senior Instructor van de Waalwijkse locatie.",
-    knowsAbout: ["Hapkido Combinatie", "Pencak Silat", "Weerbaarheidstraining"],
+    bio: "Senior Instructor bij Hapkido Yong. Al jaren actief als trainer van het Marietje Kessels-project.",
+    knowsAbout: ["Hapkido Combinatie", "Kwan Nyom Hapkido", "Weerbaarheidstraining"],
     featured: true,
     photo: "/images/trainers/marco-van-gulik.jpg",
   },
@@ -263,7 +268,7 @@ export const trainers: Trainer[] = [
 export const faq = [
   {
     q: "Vanaf welke leeftijd kan mijn kind meedoen?",
-    a: "In Berkel-Enschot kunnen kinderen meedoen vanaf 7 jaar, in aparte jeugdlessen. In Waalwijk is dat vanaf 11 jaar, in de gemixte groep samen met de volwassenen.",
+    a: "In Berkel-Enschot kunnen kinderen meedoen vanaf 7 jaar, in aparte jeugdlessen.",
   },
   {
     q: "Hoeveel kost de contributie?",
@@ -308,12 +313,14 @@ export const testimonials = [
     name: "Joris H.",
     meta: "Vader van Liam (9) · Berkel-Enschot",
   },
+  /* Tijdelijk verborgen zolang Waalwijk gestopt is:
   {
     quote:
       "Ik zocht iets praktisch, geen sport-vechten maar echte zelfverdediging. Marco geeft les met humor en serieuze inhoud, je leert technieken die op straat kloppen, niet alleen in een ring.",
     name: "Karim B.",
     meta: "Lid Waalwijk · 6 maanden",
   },
+  */
 ];
 
 export const benefits = [

@@ -32,7 +32,7 @@ const bodyFont = Inter({
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   title: {
-    default: `${site.name} Hapkido Combinatie in Berkel-Enschot & Waalwijk`,
+    default: `${site.name} Hapkido Combinatie in Berkel-Enschot`,
     template: `%s | ${site.name}`,
   },
   description: site.description,
@@ -58,7 +58,7 @@ export const metadata: Metadata = {
         url: "/images/training/training-1.jpg",
         width: 1200,
         height: 630,
-        alt: "Hapkido Yong Hapkido Combinatie training in Berkel-Enschot en Waalwijk",
+        alt: "Hapkido Yong Hapkido Combinatie training in Berkel-Enschot",
       },
     ],
   },

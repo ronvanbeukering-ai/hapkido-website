@@ -14,15 +14,14 @@ import { videoSchema } from "@/lib/jsonld";
 import { locations, benefits, faq, site } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: { absolute: "Hapkido Combinatie Berkel-Enschot & Waalwijk | Hapkido Yong" },
+  title: { absolute: "Hapkido Combinatie Berkel-Enschot | Hapkido Yong" },
   description:
-    "Hapkido Combinatie (Koreaans MMA) bij Hapkido Yong. Zelfverdediging voor alle leeftijden in Berkel-Enschot en Waalwijk. Gratis proefles.",
+    "Hapkido Combinatie (Koreaans MMA) bij Hapkido Yong. Zelfverdediging voor alle leeftijden in Berkel-Enschot. Gratis proefles.",
   keywords: [
     "hapkido nederland",
     "hapkido combinatie",
     "kwan nyom hapkido",
     "hapkido berkel-enschot",
-    "hapkido waalwijk",
     "hapkido tilburg",
     "hapkido noord-brabant",
     "ron van beukering",
@@ -31,9 +30,9 @@ export const metadata: Metadata = {
   ],
   alternates: { canonical: site.url },
   openGraph: {
-    title: "Hapkido Yong Hapkido Combinatie in Berkel-Enschot & Waalwijk",
+    title: "Hapkido Yong Hapkido Combinatie in Berkel-Enschot",
     description:
-      "Hapkido Combinatie (Koreaans MMA) bij Hapkido Yong. Zelfverdediging voor alle leeftijden in Berkel-Enschot en Waalwijk. Gratis proefles.",
+      "Hapkido Combinatie (Koreaans MMA) bij Hapkido Yong. Zelfverdediging voor alle leeftijden in Berkel-Enschot. Gratis proefles.",
     locale: "nl_NL",
     type: "website",
     images: [
@@ -49,7 +48,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Hapkido Yong Hapkido Combinatie in Noord-Brabant",
     description:
-      "Hapkido Combinatie bij Hapkido Yong. Twee locaties: Berkel-Enschot en Waalwijk. Gratis proefles.",
+      "Hapkido Combinatie bij Hapkido Yong. In Berkel-Enschot bij Tilburg. Gratis proefles.",
     images: ["/images/training/training-1.jpg"],
   },
 };
@@ -64,8 +63,8 @@ const trainingPhotos = [
   },
   {
     src: "/images/training/training-2.jpg",
-    alt: "Groepsles bij Hapkido Yong Waalwijk gemixte groep volwassenen en jongeren",
-    caption: "Groepsles Waalwijk",
+    alt: "Groepsles bij Hapkido Yong, gemixte groep volwassenen en jongeren",
+    caption: "Groepsles",
   },
   {
     src: "/images/training/training-3.jpg",
@@ -166,10 +165,10 @@ export default function Home() {
           <Reveal>
             <div className="badge-red mb-4">Locaties</div>
             <h2 className="font-[family-name:var(--font-display)] text-4xl md:text-6xl tracking-tight leading-tight">
-              Twee dojang&apos;s in Noord-Brabant
+              Onze dojang in Noord-Brabant
             </h2>
             <p className="mt-4 text-[color:var(--color-muted)] max-w-2xl">
-              Kies de locatie die het beste bij je past.
+              Kom trainen in Berkel-Enschot, vlak bij Tilburg.
             </p>
           </Reveal>
           <div className="mt-10 grid md:grid-cols-2 gap-6">

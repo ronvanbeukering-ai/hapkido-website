@@ -12,7 +12,6 @@ import { isSuperAdmin } from "@/lib/auth";
 const navLinks = [
   { href: "/hapkido-combinatie", label: "Hapkido Combinatie" },
   { href: "/lessen/berkel-enschot", label: "Berkel-Enschot" },
-  { href: "/lessen/waalwijk", label: "Waalwijk" },
   { href: "/trainers", label: "Trainers" },
   { href: "/cursussen", label: "Cursussen" },
   { href: "/contributie", label: "Contributie" },

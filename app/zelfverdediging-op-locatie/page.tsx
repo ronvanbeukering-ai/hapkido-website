@@ -19,7 +19,6 @@ export const metadata: Metadata = {
     "workshop zelfverdediging teamuitje",
     "agressietraining zorg",
     "zelfverdediging workshop Tilburg",
-    "zelfverdediging workshop Waalwijk",
   ],
   alternates: { canonical: `${site.url}/zelfverdediging-op-locatie` },
   openGraph: {

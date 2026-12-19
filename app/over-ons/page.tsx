@@ -10,7 +10,7 @@ import { site } from "@/lib/site";
 export const metadata: Metadata = {
   title: "Over ons — Hapkido in Noord-Brabant sinds 2006",
   description:
-    "Hapkido Yong brengt Hapkido Combinatie naar Noord-Brabant. Opgericht door Master Ron van Beukering, vestigingen in Berkel-Enschot en Waalwijk.",
+    "Hapkido Yong brengt Hapkido Combinatie naar Noord-Brabant. Opgericht door Master Ron van Beukering, gevestigd in Berkel-Enschot.",
   keywords: [
     "hapkido yong",
     "hapkido combinatie",
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Over Hapkido Yong Hapkido in Noord-Brabant sinds 2006",
     description:
-      "Hapkido Yong brengt Hapkido Combinatie naar Noord-Brabant. Opgericht door Master Ron van Beukering, met vestigingen in Berkel-Enschot en Waalwijk.",
+      "Hapkido Yong brengt Hapkido Combinatie naar Noord-Brabant. Opgericht door Master Ron van Beukering, gevestigd in Berkel-Enschot.",
     locale: "nl_NL",
     type: "website",
     images: [{ url: "/images/training/training-1.jpg", width: 1200, height: 630, alt: "Hapkido Yong training in Noord-Brabant" }],
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Over Hapkido Yong Hapkido in Noord-Brabant",
-    description: "Opgericht door Master Ron van Beukering in 2006. Twee locaties: Berkel-Enschot en Waalwijk.",
+    description: "Opgericht door Master Ron van Beukering in 2006. Locatie: Berkel-Enschot.",
     images: ["/images/training/training-1.jpg"],
   },
 };
@@ -89,10 +89,9 @@ export default function Page() {
                 </div>
               </div>
               <div>
-                <div className="text-xs text-[color:var(--color-muted)] uppercase tracking-widest">Locaties</div>
+                <div className="text-xs text-[color:var(--color-muted)] uppercase tracking-widest">Locatie</div>
                 <div className="mt-2 space-y-2 text-sm text-[color:var(--color-text)]">
                   <div>Kerkstraat 9B, Berkel-Enschot</div>
-                  <div>Dominee Louwe Kooymanslaan 9, Waalwijk</div>
                 </div>
               </div>
               <div>

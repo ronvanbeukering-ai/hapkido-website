@@ -25,7 +25,7 @@ function isRateLimited(ip: string): boolean {
 }
 
 // Allowed locatie values – validated against a whitelist to prevent injection
-const ALLOWED_LOCATIES = new Set(["Berkel-Enschot", "Waalwijk", "onbekend"]);
+const ALLOWED_LOCATIES = new Set(["Berkel-Enschot", "onbekend"]);
 const ALLOWED_DAGEN = new Set(["Maandag", "Woensdag", "Zaterdag", "Maakt niet uit", ""]);
 const ALLOWED_VOOR = new Set(["mezelf", "kind", ""]);
 

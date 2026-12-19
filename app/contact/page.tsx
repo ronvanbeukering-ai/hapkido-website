@@ -8,30 +8,29 @@ import { breadcrumbSchema } from "@/lib/jsonld";
 import { site, locations } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Contact — Berkel-Enschot & Waalwijk",
+  title: "Contact — Berkel-Enschot",
   description:
-    "Neem contact op met Hapkido Yong via WhatsApp of telefonisch. Twee locaties in Berkel-Enschot en Waalwijk.",
+    "Neem contact op met Hapkido Yong via WhatsApp of telefonisch. Training in Berkel-Enschot.",
   keywords: [
     "contact hapkido yong",
     "hapkido berkel-enschot contact",
-    "hapkido waalwijk contact",
     "hapkido tilburg bellen",
     "hapkido aanmelden",
     "hapkido whatsapp",
   ],
   alternates: { canonical: `${site.url}/contact` },
   openGraph: {
-    title: "Contact Hapkido Yong Berkel-Enschot & Waalwijk",
+    title: "Contact Hapkido Yong Berkel-Enschot",
     description:
-      "Bel of WhatsApp Hapkido Yong. Vermeld je leeftijd en locatie. Twee locaties in Noord-Brabant: Berkel-Enschot en Waalwijk.",
+      "Bel of WhatsApp Hapkido Yong. Vermeld je leeftijd en locatie. Training in Berkel-Enschot, Noord-Brabant.",
     locale: "nl_NL",
     type: "website",
     images: [{ url: "/images/training/training-1.jpg", width: 1200, height: 630, alt: "Hapkido Yong contact opnemen" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Contact Hapkido Yong Berkel-Enschot & Waalwijk",
-    description: "Bel of WhatsApp +31 6 46 55 55 55. Twee locaties: Berkel-Enschot en Waalwijk.",
+    title: "Contact Hapkido Yong Berkel-Enschot",
+    description: "Bel of WhatsApp +31 6 46 55 55 55. Training in Berkel-Enschot.",
     images: ["/images/training/training-1.jpg"],
   },
 };
@@ -89,7 +88,7 @@ export default function Page() {
           <Reveal>
             <div className="badge-red mb-4">Bezoek</div>
             <h2 className="font-[family-name:var(--font-display)] text-4xl md:text-5xl tracking-tight">
-              Twee locaties
+              Onze locatie
             </h2>
           </Reveal>
           <div className="mt-10 grid md:grid-cols-2 gap-5">

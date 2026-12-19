@@ -12,7 +12,7 @@ import { site, trainers } from "@/lib/site";
 export const metadata: Metadata = {
   title: "Trainers — Master Ron van Beukering & team",
   description:
-    "Ontmoet de trainers van Hapkido Yong. Master Ron van Beukering (6e Dan) leidt het team in Berkel-Enschot en Waalwijk. Plan een gratis proefles.",
+    "Ontmoet de trainers van Hapkido Yong. Master Ron van Beukering (6e Dan) leidt het team in Berkel-Enschot. Plan een gratis proefles.",
   keywords: [
     "hapkido trainer nederland",
     "ron van beukering hapkido",
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Trainers Master Ron van Beukering & team Hapkido Yong",
     description:
-      "Master Ron van Beukering (6e Dan) leidt het team van Hapkido Yong. Gediplomeerde instructeurs in Berkel-Enschot en Waalwijk.",
+      "Master Ron van Beukering (6e Dan) leidt het team van Hapkido Yong. Gediplomeerde instructeurs in Berkel-Enschot.",
     locale: "nl_NL",
     type: "website",
     images: [{ url: "/images/trainers/ron-van-beukering.jpg", width: 1200, height: 630, alt: "Master Ron van Beukering 6e Dan Hapkido Combinatie" }],
@@ -34,7 +34,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Trainers Hapkido Yong Master Ron van Beukering",
-    description: "Master Ron van Beukering (6e Dan) en team. Gediplomeerde instructeurs in Berkel-Enschot en Waalwijk.",
+    description: "Master Ron van Beukering (6e Dan) en team. Gediplomeerde instructeurs in Berkel-Enschot.",
     images: ["/images/trainers/ron-van-beukering.jpg"],
   },
 };
@@ -134,7 +134,7 @@ export default function Page() {
               Train Hapkido Combinatie in Noord-Brabant
             </h2>
             <p className="text-[color:var(--color-muted)] leading-relaxed mb-6">
-              Onze trainers geven les op twee locaties: <Link href="/lessen/berkel-enschot" className="text-[color:var(--color-accent-300)] hover:underline">Berkel-Enschot</Link> (Master Ron van Beukering) en <Link href="/lessen/waalwijk" className="text-[color:var(--color-accent-300)] hover:underline">Waalwijk</Link> (KSN Marco van Gulik). Bekijk ook meer over <Link href="/hapkido-combinatie" className="text-[color:var(--color-accent-300)] hover:underline">Hapkido Combinatie</Link>.
+              Onze trainers geven les in <Link href="/lessen/berkel-enschot" className="text-[color:var(--color-accent-300)] hover:underline">Berkel-Enschot</Link>, onder leiding van Master Ron van Beukering. Bekijk ook meer over <Link href="/hapkido-combinatie" className="text-[color:var(--color-accent-300)] hover:underline">Hapkido Combinatie</Link>.
             </p>
           </Reveal>
         </div>

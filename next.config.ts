@@ -18,6 +18,8 @@ const nextConfig: NextConfig = {
   async redirects() {
     return [
       { source: "/lessen", destination: "/lessen/berkel-enschot", permanent: true },
+      // Waalwijk tijdelijk gestopt (zie active in lib/site.ts). Tijdelijke redirect.
+      { source: "/lessen/waalwijk", destination: "/lessen/berkel-enschot", permanent: false },
       // Stale URL from a much older version of the site, still occasionally crawled.
       { source: "/index.htm", destination: "/", permanent: true },
     ];

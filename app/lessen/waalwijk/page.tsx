@@ -9,9 +9,9 @@ import { FAQ } from "@/components/FAQ";
 import { Reveal } from "@/components/Reveal";
 import { JsonLd } from "@/components/JsonLd";
 import { locationSchema, breadcrumbSchema } from "@/lib/jsonld";
-import { site, locations, faq } from "@/lib/site";
+import { site, allLocations, faq } from "@/lib/site";
 
-const loc = locations.find((l) => l.slug === "waalwijk")!;
+const loc = allLocations.find((l) => l.slug === "waalwijk")!;
 
 export const metadata: Metadata = {
   title: "Hapkido Waalwijk Hapkido Combinatie, Gratis proefles",
